@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nieuwe-test
+data:
+  test: "Nog meer test informatie"
+  nieuweKey: 123
